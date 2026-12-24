@@ -17,5 +17,5 @@ Sample Output:
   Enter your choice: 1
   Enter two number: 10 5
   Addition=15.00
-Screenshots
+Screenshots:
   Screenshots of the program execution are uploaded in this repository
