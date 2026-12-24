@@ -18,4 +18,4 @@ Sample Output:
   Enter two number: 10 5
   Addition=15.00
 Screenshots:
-  Screenshots of the program execution are uploaded in this repository
+  Screenshots of the program execution are uploaded in the repository
